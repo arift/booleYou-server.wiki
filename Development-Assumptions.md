@@ -1,1 +1,1 @@
-TODO
+Before developing for the booleYou server, it is assumed that you have some knowlegde of Javascript and MongoDB. This project uses Node, the download and installation of this framework is described in this documentation.
