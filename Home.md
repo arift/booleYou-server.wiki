@@ -2,9 +2,6 @@
 
 booleYou is a mobile oriented social media application which allows users to communicate using a Twitter inspired extreme limited communication platform (XLCP). This repository contains all server-side code for booleYou. The client side code repository can be found <a href="https://github.com/arift/booleYou-client" target="_blank">here</a>. This documentation will address administrator and developer needs. For administrators we include how to install and run the server software, current beta features, and known issues. For developers we include development assumptions we made, how to install and edit the code, how to track issues, and our testing framework. Note that some developer material from the client side code is relevant to the server side code and links to those sections are included below. Users will be interested in the client side content linked to above.
 
-<h3>Introduction
-
-Maybe we don't actually need this, I'll skip for now
 
 <h3>For Administrators
 
