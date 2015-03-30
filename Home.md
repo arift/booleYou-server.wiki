@@ -8,7 +8,7 @@ Maybe we don't actually need this, I'll skip for now
 
 <h3>For Administrators
 
-<a href="https://github.com/arift/booleYou-client/wiki/How-to-Install-and-Run-Software" target="_blank">How to install and run software</a>
+<a href="https://github.com/arift/booleYou-server/wiki/How-to-install-and-Run-Software" target="_blank">How to install and run software</a>
 
 <a href="https://github.com/arift/booleYou-client/wiki/Beta-Features" target="_blank">Beta Features</a>
 
