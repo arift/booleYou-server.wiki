@@ -1,1 +1,1 @@
-TODO
+At this time there are no "admin features" for booleYou. We feel that booleYou should be largely dependent upon it's users, therefore the only non-user interactions that should occur with the server are updates from developers.
