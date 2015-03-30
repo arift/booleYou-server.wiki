@@ -1,0 +1,7 @@
+<ol>
+<li>Make sure you have <a href="http://nodejs.org/" target="_blank">Node installed</a>.</li>
+<li>Clone the repo at https://github.com/arift/booleYou-server</li>
+<li>Go into the booleYou-server directory from command line and type npm install. This will install all the dependencies you need.</li>
+<li>Type npm start to start the server.</li>
+<li>Go to http://localhost:3000/ from a browser to access the server.</li>
+</ol>
