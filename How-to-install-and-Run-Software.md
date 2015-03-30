@@ -1,3 +1,5 @@
+These instructions define how to locate, compile, and run the booleYou server.
+
 <ol>
 <li>Make sure you have <a href="http://nodejs.org/" target="_blank">Node installed</a>.</li>
 <li>Clone the repo at <a href="https://github.com/arift/booleYou-server" target="_blank">https://github.com/arift/booleYou-server</a></li>
