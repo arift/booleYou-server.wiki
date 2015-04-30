@@ -1,1 +1,1 @@
-The following is a list of known issues with the server. These issues will hopefully be resolved in future releases of booleYou. Information regarding all active issues can be found <a href="https://github.com/arift/booleYou-server/issues" target="_blank">here</a>
+Information regarding all active issues can be found <a href="https://github.com/arift/booleYou-server/issues" target="_blank">here</a>. If you encounter an issue not addressed on the page please add it to bring it to the developers attention
