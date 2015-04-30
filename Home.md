@@ -9,8 +9,6 @@ Users will be interested in the client side content linked to above.
 
 <a href="https://github.com/arift/booleYou-server/wiki/How-to-install-and-Run-Software" target="_blank">How to Install and Run Software</a>
 
-<a href="https://github.com/arift/booleYou-server/wiki/How-to-install-and-edit-Software" target="_blank">How to Install and Edit Software</a>
-
 <a href="https://github.com/arift/booleYou-server/wiki/1.0-Features" target="_blank">1.0 Features</a>
 
 <a href="https://github.com/arift/booleYou-server/wiki/Known-Issues" target="_blank">Known Issues</a>
